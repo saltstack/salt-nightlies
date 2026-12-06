@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-06",
+    "branch": "3006.x",
+    "tag": "v3006.30+1.g9dfc4d9fff",
+    "commit": "9dfc4d9fff18ed845b987d0875798f02f4f15e68",
+    "salt_version": "3006.30+1.g9dfc4d9fff",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/47587547807",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3006.30+1.g9dfc4d9fff",
+    "overall_status": "success",
+    "artifact_count": 26,
+    "test_counts": {
+      "totals": {
+        "tests": 8793,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 3662,
+        "passed": 8793,
+        "unique": 4758
+      },
+      "by_suite_os": {
+        "functional|amazonlinux-2023-arm64": {
+          "tests": 872,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 601,
+          "passed": 872
+        },
+        "functional|photonos-4": {
+          "tests": 369,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 368,
+          "passed": 369
+        },
+        "functional|ubuntu-22.04-arm64": {
+          "tests": 218,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 519,
+          "passed": 218
+        },
+        "unit|debian-12-arm64": {
+          "tests": 3280,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 849,
+          "passed": 3280
+        },
+        "unit|fedora-43": {
+          "tests": 3282,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 847,
+          "passed": 3282
+        },
+        "unit|windows-2022": {
+          "tests": 386,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 239,
+          "passed": 386
+        },
+        "unit|windows-2025": {
+          "tests": 386,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 239,
+          "passed": 386
+        }
+      }
+    }
+  },
+  {
     "date": "2026-11-26",
     "branch": "3006.x",
     "tag": "v3006.30+0.g7b951f1975",
