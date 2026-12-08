@@ -87,6 +87,148 @@
     }
   },
   {
+    "date": "2026-12-08",
+    "branch": "3007.x",
+    "tag": "v3007.17+21.gabc03015d1",
+    "commit": "abc03015d18906e94e1959a02e6fadf16df8e045",
+    "salt_version": "3007.17+21.gabc03015d1",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/47953166981",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3007.17+21.gabc03015d1",
+    "overall_status": "success",
+    "artifact_count": 39,
+    "test_counts": {
+      "totals": {
+        "tests": 24780,
+        "failed": 0,
+        "flaky": 2,
+        "skipped": 9189,
+        "passed": 24778,
+        "unique": 13508
+      },
+      "by_suite_os": {
+        "functional|amazonlinux-2": {
+          "tests": 185,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 592,
+          "passed": 185
+        },
+        "functional|debian-12-arm64": {
+          "tests": 451,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 326,
+          "passed": 451
+        },
+        "functional|debian-13": {
+          "tests": 198,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 579,
+          "passed": 198
+        },
+        "functional|rockylinux-8-arm64": {
+          "tests": 773,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 781,
+          "passed": 773
+        },
+        "functional|ubuntu-22.04-arm64": {
+          "tests": 687,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 866,
+          "passed": 687
+        },
+        "integration|amazonlinux-2": {
+          "tests": 189,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 406,
+          "passed": 189
+        },
+        "integration|debian-11": {
+          "tests": 215,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 83,
+          "passed": 215
+        },
+        "integration|macos-15-intel": {
+          "tests": 0,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 4,
+          "passed": 0
+        },
+        "integration|rockylinux-9": {
+          "tests": 459,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 433,
+          "passed": 459
+        },
+        "integration|windows-2022": {
+          "tests": 1,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 163,
+          "passed": 1
+        },
+        "integration|windows-2025": {
+          "tests": 34,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 294,
+          "passed": 34
+        },
+        "unit|amazonlinux-2023-arm64": {
+          "tests": 3486,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 868,
+          "passed": 3486
+        },
+        "unit|debian-13": {
+          "tests": 3484,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 870,
+          "passed": 3484
+        },
+        "unit|macos-15": {
+          "tests": 118,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 11,
+          "passed": 118
+        },
+        "unit|photonos-4": {
+          "tests": 7356,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 1350,
+          "passed": 7356
+        },
+        "unit|rockylinux-8-arm64": {
+          "tests": 3660,
+          "failed": 0,
+          "flaky": 2,
+          "skipped": 693,
+          "passed": 3658
+        },
+        "unit|ubuntu-24.04": {
+          "tests": 3484,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 870,
+          "passed": 3484
+        }
+      }
+    }
+  },
+  {
     "date": "2026-12-07",
     "branch": "3006.x",
     "tag": "v3006.30+10.g24db0345fb",
