@@ -229,6 +229,50 @@
     }
   },
   {
+    "date": "2026-12-08",
+    "branch": "master",
+    "tag": "v3009.0+0na.ac548ff1a7",
+    "commit": "ac548ff1a7fc0e95d75ca6a79b5a08c5d896365f",
+    "salt_version": "3009.0+0na.ac548ff1a7",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/47953158033",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.ac548ff1a7",
+    "overall_status": "success",
+    "artifact_count": 6,
+    "test_counts": {
+      "totals": {
+        "tests": 4033,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 1110,
+        "passed": 4033,
+        "unique": 3840
+      },
+      "by_suite_os": {
+        "integration|macos-15": {
+          "tests": 0,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 4,
+          "passed": 0
+        },
+        "unit|photonos-4-arm64": {
+          "tests": 3516,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 878,
+          "passed": 3516
+        },
+        "unit|windows-2022": {
+          "tests": 517,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 228,
+          "passed": 517
+        }
+      }
+    }
+  },
+  {
     "date": "2026-12-07",
     "branch": "3006.x",
     "tag": "v3006.30+10.g24db0345fb",
@@ -688,43 +732,6 @@
   },
   {
     "date": "2026-11-24",
-    "branch": "master",
-    "tag": "v3009.0+0na.55df51a7d9",
-    "commit": "55df51a7d920d110aa06fda276d2587e20e048fb",
-    "salt_version": "3009.0+0na.55df51a7d9",
-    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/45296499071",
-    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.55df51a7d9",
-    "overall_status": "success",
-    "artifact_count": 15,
-    "test_counts": {
-      "totals": {
-        "tests": 127,
-        "failed": 0,
-        "flaky": 0,
-        "skipped": 46,
-        "passed": 127,
-        "unique": 127
-      },
-      "by_suite_os": {
-        "integration|macos-15": {
-          "tests": 0,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 2,
-          "passed": 0
-        },
-        "unit|macos-15": {
-          "tests": 127,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 44,
-          "passed": 127
-        }
-      }
-    }
-  },
-  {
-    "date": "2026-11-24",
     "branch": "3007.x",
     "tag": "v3007.17+0.g1e6d1a786d",
     "commit": "1e6d1a786d3b96d3ab9d4b114f47d0e91bcd640e",
@@ -859,6 +866,43 @@
     }
   },
   {
+    "date": "2026-11-24",
+    "branch": "master",
+    "tag": "v3009.0+0na.55df51a7d9",
+    "commit": "55df51a7d920d110aa06fda276d2587e20e048fb",
+    "salt_version": "3009.0+0na.55df51a7d9",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/45296499071",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.55df51a7d9",
+    "overall_status": "success",
+    "artifact_count": 15,
+    "test_counts": {
+      "totals": {
+        "tests": 127,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 46,
+        "passed": 127,
+        "unique": 127
+      },
+      "by_suite_os": {
+        "integration|macos-15": {
+          "tests": 0,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 2,
+          "passed": 0
+        },
+        "unit|macos-15": {
+          "tests": 127,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 44,
+          "passed": 127
+        }
+      }
+    }
+  },
+  {
     "date": "2026-11-23",
     "branch": "3006.x",
     "tag": "v3006.30+3.gd8f9357f9a",
@@ -890,28 +934,6 @@
     "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3008.5+316.g8bb50ec28a",
     "overall_status": "success",
     "artifact_count": 12,
-    "test_counts": {
-      "totals": {
-        "tests": 0,
-        "failed": 0,
-        "flaky": 0,
-        "skipped": 0,
-        "passed": 0,
-        "unique": 0
-      },
-      "by_suite_os": {}
-    }
-  },
-  {
-    "date": "2026-11-23",
-    "branch": "master",
-    "tag": "v3009.0+0na.c955ae493c",
-    "commit": "c955ae493ce33bca359e37248a993e2c38371a63",
-    "salt_version": "3009.0+0na.c955ae493c",
-    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/45088658837",
-    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.c955ae493c",
-    "overall_status": "success",
-    "artifact_count": 10,
     "test_counts": {
       "totals": {
         "tests": 0,
@@ -1043,6 +1065,28 @@
           "passed": 360
         }
       }
+    }
+  },
+  {
+    "date": "2026-11-23",
+    "branch": "master",
+    "tag": "v3009.0+0na.c955ae493c",
+    "commit": "c955ae493ce33bca359e37248a993e2c38371a63",
+    "salt_version": "3009.0+0na.c955ae493c",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/45088658837",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.c955ae493c",
+    "overall_status": "success",
+    "artifact_count": 10,
+    "test_counts": {
+      "totals": {
+        "tests": 0,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "passed": 0,
+        "unique": 0
+      },
+      "by_suite_os": {}
     }
   },
   {
@@ -1291,28 +1335,6 @@
   },
   {
     "date": "2026-11-12",
-    "branch": "master",
-    "tag": "v3009.0+0na.390d168fac",
-    "commit": "390d168fac169bc3b53750815b63682b913e486d",
-    "salt_version": "3009.0+0na.390d168fac",
-    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/43130467038",
-    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.390d168fac",
-    "overall_status": "success",
-    "artifact_count": 14,
-    "test_counts": {
-      "totals": {
-        "tests": 0,
-        "failed": 0,
-        "flaky": 0,
-        "skipped": 0,
-        "passed": 0,
-        "unique": 0
-      },
-      "by_suite_os": {}
-    }
-  },
-  {
-    "date": "2026-11-12",
     "branch": "3007.x",
     "tag": "v3007.17+0.g255e983457",
     "commit": "255e983457273613db9e1209f2fcb002a32fbe7a",
@@ -1388,6 +1410,28 @@
           "passed": 987
         }
       }
+    }
+  },
+  {
+    "date": "2026-11-12",
+    "branch": "master",
+    "tag": "v3009.0+0na.390d168fac",
+    "commit": "390d168fac169bc3b53750815b63682b913e486d",
+    "salt_version": "3009.0+0na.390d168fac",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/43130467038",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.390d168fac",
+    "overall_status": "success",
+    "artifact_count": 14,
+    "test_counts": {
+      "totals": {
+        "tests": 0,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "passed": 0,
+        "unique": 0
+      },
+      "by_suite_os": {}
     }
   },
   {
@@ -2605,6 +2649,106 @@
   },
   {
     "date": "2026-11-07",
+    "branch": "3007.x",
+    "tag": "v3007.17+0.gcc70c47c86",
+    "commit": "cc70c47c860259d93a16f3fb7c00eafdbc0ef6a3",
+    "salt_version": "3007.17+0.gcc70c47c86",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/42142883157",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3007.17+0.gcc70c47c86",
+    "overall_status": "success",
+    "artifact_count": 55,
+    "test_counts": {
+      "totals": {
+        "tests": 2525,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 1919,
+        "passed": 2525,
+        "unique": 1695
+      },
+      "by_suite_os": {
+        "functional|macos-15": {
+          "tests": 49,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 19,
+          "passed": 49
+        },
+        "functional|macos-15-intel": {
+          "tests": 20,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 14,
+          "passed": 20
+        },
+        "functional|windows-2022": {
+          "tests": 737,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 208,
+          "passed": 737
+        },
+        "functional|windows-2025": {
+          "tests": 318,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 155,
+          "passed": 318
+        },
+        "integration|macos-15": {
+          "tests": 5,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 10,
+          "passed": 5
+        },
+        "integration|windows-2022": {
+          "tests": 34,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 294,
+          "passed": 34
+        },
+        "integration|windows-2025": {
+          "tests": 34,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 294,
+          "passed": 34
+        },
+        "unit|macos-15": {
+          "tests": 118,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 11,
+          "passed": 118
+        },
+        "unit|macos-15-intel": {
+          "tests": 118,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 11,
+          "passed": 118
+        },
+        "unit|windows-2022": {
+          "tests": 732,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 598,
+          "passed": 732
+        },
+        "unit|windows-2025": {
+          "tests": 360,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 305,
+          "passed": 360
+        }
+      }
+    }
+  },
+  {
+    "date": "2026-11-07",
     "branch": "master",
     "tag": "v3009.0+0na.c9a4996a07",
     "commit": "c9a4996a0726b5c45f120ee2ec988d7418d9344c",
@@ -3681,106 +3825,6 @@
           "flaky": 0,
           "skipped": 732,
           "passed": 2085
-        }
-      }
-    }
-  },
-  {
-    "date": "2026-11-07",
-    "branch": "3007.x",
-    "tag": "v3007.17+0.gcc70c47c86",
-    "commit": "cc70c47c860259d93a16f3fb7c00eafdbc0ef6a3",
-    "salt_version": "3007.17+0.gcc70c47c86",
-    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/42142883157",
-    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3007.17+0.gcc70c47c86",
-    "overall_status": "success",
-    "artifact_count": 55,
-    "test_counts": {
-      "totals": {
-        "tests": 2525,
-        "failed": 0,
-        "flaky": 0,
-        "skipped": 1919,
-        "passed": 2525,
-        "unique": 1695
-      },
-      "by_suite_os": {
-        "functional|macos-15": {
-          "tests": 49,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 19,
-          "passed": 49
-        },
-        "functional|macos-15-intel": {
-          "tests": 20,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 14,
-          "passed": 20
-        },
-        "functional|windows-2022": {
-          "tests": 737,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 208,
-          "passed": 737
-        },
-        "functional|windows-2025": {
-          "tests": 318,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 155,
-          "passed": 318
-        },
-        "integration|macos-15": {
-          "tests": 5,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 10,
-          "passed": 5
-        },
-        "integration|windows-2022": {
-          "tests": 34,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 294,
-          "passed": 34
-        },
-        "integration|windows-2025": {
-          "tests": 34,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 294,
-          "passed": 34
-        },
-        "unit|macos-15": {
-          "tests": 118,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 11,
-          "passed": 118
-        },
-        "unit|macos-15-intel": {
-          "tests": 118,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 11,
-          "passed": 118
-        },
-        "unit|windows-2022": {
-          "tests": 732,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 598,
-          "passed": 732
-        },
-        "unit|windows-2025": {
-          "tests": 360,
-          "failed": 0,
-          "flaky": 0,
-          "skipped": 305,
-          "passed": 360
         }
       }
     }
@@ -5410,28 +5454,6 @@
   },
   {
     "date": "2026-11-05",
-    "branch": "master",
-    "tag": "v3009.0+0na.4840c2beed",
-    "commit": "4840c2beedf97185289ca7bfe0b98582f8119a07",
-    "salt_version": "3009.0+0na.4840c2beed",
-    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/41941489171",
-    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.4840c2beed",
-    "overall_status": "success",
-    "artifact_count": 6,
-    "test_counts": {
-      "totals": {
-        "tests": 0,
-        "failed": 0,
-        "flaky": 0,
-        "skipped": 0,
-        "passed": 0,
-        "unique": 0
-      },
-      "by_suite_os": {}
-    }
-  },
-  {
-    "date": "2026-11-05",
     "branch": "3007.x",
     "tag": "v3007.17+7.gcc70c47c86",
     "commit": "cc70c47c860259d93a16f3fb7c00eafdbc0ef6a3",
@@ -5521,6 +5543,28 @@
           "passed": 360
         }
       }
+    }
+  },
+  {
+    "date": "2026-11-05",
+    "branch": "master",
+    "tag": "v3009.0+0na.4840c2beed",
+    "commit": "4840c2beedf97185289ca7bfe0b98582f8119a07",
+    "salt_version": "3009.0+0na.4840c2beed",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/41941489171",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.4840c2beed",
+    "overall_status": "success",
+    "artifact_count": 6,
+    "test_counts": {
+      "totals": {
+        "tests": 0,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "passed": 0,
+        "unique": 0
+      },
+      "by_suite_os": {}
     }
   },
   {
