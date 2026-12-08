@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-08",
+    "branch": "3006.x",
+    "tag": "v3006.30+0.g24db0345fb",
+    "commit": "24db0345fbfe1756534a01dfa4b127a644452e30",
+    "salt_version": "3006.30+0.g24db0345fb",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/47953167692",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3006.30+0.g24db0345fb",
+    "overall_status": "success",
+    "artifact_count": 25,
+    "test_counts": {
+      "totals": {
+        "tests": 4103,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 2092,
+        "passed": 4103,
+        "unique": 3878
+      },
+      "by_suite_os": {
+        "functional|debian-13": {
+          "tests": 211,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 526,
+          "passed": 211
+        },
+        "functional|rockylinux-9": {
+          "tests": 218,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 519,
+          "passed": 218
+        },
+        "functional|windows-2025": {
+          "tests": 315,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 147,
+          "passed": 315
+        },
+        "integration|macos-15": {
+          "tests": 0,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 3,
+          "passed": 0
+        },
+        "unit|fedora-43": {
+          "tests": 3282,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 847,
+          "passed": 3282
+        },
+        "unit|macos-15-intel": {
+          "tests": 77,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 50,
+          "passed": 77
+        }
+      }
+    }
+  },
+  {
     "date": "2026-12-07",
     "branch": "3006.x",
     "tag": "v3006.30+10.g24db0345fb",
