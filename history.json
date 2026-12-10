@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-10",
+    "branch": "3006.x",
+    "tag": "v3006.30+1.gb8aa770882",
+    "commit": "b8aa77088277f9d20d1edcc5e618b80666084a5d",
+    "salt_version": "3006.30+1.gb8aa770882",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/48439453815",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3006.30+1.gb8aa770882",
+    "overall_status": "success",
+    "artifact_count": 32,
+    "test_counts": {
+      "totals": {
+        "tests": 4777,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 2580,
+        "passed": 4777,
+        "unique": 4365
+      },
+      "by_suite_os": {
+        "functional|macos-15": {
+          "tests": 37,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 31,
+          "passed": 37
+        },
+        "functional|photonos-4-arm64": {
+          "tests": 204,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 533,
+          "passed": 204
+        },
+        "functional|photonos-5-arm64": {
+          "tests": 168,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 568,
+          "passed": 168
+        },
+        "functional|windows-2022": {
+          "tests": 315,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 147,
+          "passed": 315
+        },
+        "functional|windows-2025": {
+          "tests": 315,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 147,
+          "passed": 315
+        },
+        "integration|macos-15": {
+          "tests": 2,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 5,
+          "passed": 2
+        },
+        "integration|macos-15-intel": {
+          "tests": 0,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 4,
+          "passed": 0
+        },
+        "unit|debian-13": {
+          "tests": 3280,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 849,
+          "passed": 3280
+        },
+        "unit|macos-15-intel": {
+          "tests": 121,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 7,
+          "passed": 121
+        },
+        "unit|windows-2022": {
+          "tests": 335,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 289,
+          "passed": 335
+        }
+      }
+    }
+  },
+  {
     "date": "2026-12-08",
     "branch": "3006.x",
     "tag": "v3006.30+0.g24db0345fb",
