@@ -81,6 +81,50 @@
     }
   },
   {
+    "date": "2026-12-11",
+    "branch": "master",
+    "tag": "v3009.0+0na.e25996f4fc",
+    "commit": "e25996f4fcc9b9639e6f518d04921b687a4d336e",
+    "salt_version": "3009.0+0na.e25996f4fc",
+    "nightly_run_url": "https://github.com/saltstack/salt-nightlies/actions/runs/48681510637",
+    "release_url": "https://github.com/saltstack/salt-nightlies/releases/tag/v3009.0+0na.e25996f4fc",
+    "overall_status": "success",
+    "artifact_count": 26,
+    "test_counts": {
+      "totals": {
+        "tests": 7810,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 1163,
+        "passed": 7810,
+        "unique": 3977
+      },
+      "by_suite_os": {
+        "unit|debian-11": {
+          "tests": 3838,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 561,
+          "passed": 3838
+        },
+        "unit|macos-15-intel": {
+          "tests": 127,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 44,
+          "passed": 127
+        },
+        "unit|ubuntu-24.04": {
+          "tests": 3845,
+          "failed": 0,
+          "flaky": 0,
+          "skipped": 558,
+          "passed": 3845
+        }
+      }
+    }
+  },
+  {
     "date": "2026-12-10",
     "branch": "3006.x",
     "tag": "v3006.30+1.gb8aa770882",
